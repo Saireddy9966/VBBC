@@ -677,7 +677,7 @@ p{ margin:0 0 1em; color:var(--ink-soft); }
     gap:14px;
     padding-bottom:14px;
   }
-  .gallery-card img{ height:260px; }
+  .gallery-card img{ height:400px; }
   .gallery-card figcaption{ padding:12px 14px; }
   .modal-overlay{
     align-items:flex-end;
